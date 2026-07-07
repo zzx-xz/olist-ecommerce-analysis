@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# Raw data files
+data/*.csv
+
+# Temporary files
+*.tmp
+*.log
+
+# Power BI temporary files
+~$*.pbix
+*.pbit
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+.agents/
