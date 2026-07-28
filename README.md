@@ -33,7 +33,6 @@
 ```text
 olist-ecommerce-analysis/
 ├── data/
-├── docs/
 ├── images/
 ├── mysql/
 ├── powerbi/
